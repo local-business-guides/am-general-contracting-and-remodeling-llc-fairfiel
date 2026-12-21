@@ -26,6 +26,9 @@
 - [general contractor in fairfield for Your Remodel](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/general-contractor-in-fairfield/): Plan your remodel with a general contractor in fairfield, clarify the work, and call AM General Contracting & Remodeling LLC in Fairfield today.
 - [How to Choose the best general contractor](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/best-general-contractor/): Compare the best general contractor options for your Fairfield remodel, get clear on project fit, and call AM General Contracting & Remodeling LLC today.
 
+## Newsroom
+- [Fairfield Readers Can Explore a New Contractor Guide and Podcast from AM General Contracting](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/news/2026-12-21-fairfield-readers-can-explore-a-new-contractor/): AM General Contracting & Remodeling LLC released a Fairfield general contractor guide, a podcast episode and a SoundCloud audio version. (2026-12-21)
+
 ## Pages
 - [General Contractor in Fairfield, Connecticut](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/): Plan a home or business remodel with a general contractor serving Fairfield, Connecticut. Call +1203-300-6302.
 - [About AM General Contracting & Remodeling LLC](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/about/): About AM General Contracting & Remodeling LLC, Fairfield.
@@ -33,3 +36,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/am-general-contracting-and-remodeling-llc-fairfiel/news/rss.xml)
